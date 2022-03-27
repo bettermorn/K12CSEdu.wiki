@@ -3,8 +3,7 @@
 AP Computer Science Principles  https://apcentral.collegeboard.org/courses/ap-computer-science-principles
 
 ## K12CS架构
-K12cs.org
-
+https://www.K12cs.org
 
 # 美国K12 AI相关信息
 * 网站 http://ai4k12.org/
@@ -34,26 +33,24 @@ https://ny.pbslearningmedia.org/collection/crash-course-computer-science
 ### 课程链接
 * 官网：https://bjc.edc.org
 * 在线课程: https://courses.edx.org/courses/course-v1:BerkeleyX+BJC.12x+3T2017/course/
+### 课程语言
+* 使用SNAP！可访问 https://snap.berkeley.edu/
+* 孟老师SNAP！相关资料 http://edu.snapontop.org/  孟老师的SNAP平台   http://www.snapontop.org/ 注：孟老师花了三年时间做了这门课程，也与国际人士有广泛交流。
+具体内容请参考链接    https://mp.weixin.qq.com/s/-vW2UwmsyLVYlEFpCgaYRg【ACM-W公益编程活动】用计算机代码做刺绣和小游戏
 ### 教师手册
-Beauty and Joy of Computing Teacher Guide  https://bjc.edc.org/bjc-r/course/bjc4nyc_teacher.html
-Introduction to Teacher Guide:https://bjc.edc.org/bjc-r/cur/teaching-guide/U1/overview.html?course=bjc4nyc_teacher.html&novideo&noassignment
-Unit 1 Teacher Guide: Introduction to Programming:https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/1-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
-Unit 2 Teacher Guide: Abstraction:https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/2-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
-Unit 3 Teacher Guide: Data Structures:https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/3-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
-Practice AP Create Task Teacher Guide:https://bjc.edc.org/bjc-r/cur/teaching-guide/resources/AP-performance-tasks.html?course=bjc4nyc_teacher.html&novideo&noassignment
-Unit 4 Teacher Guide: How the Internet Works: https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/4-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
-Unit 5 Teacher Guide: Algorithms and Simulations:https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/5-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
-AP Create Task Teacher Guide:https://bjc.edc.org/bjc-r/cur/teaching-guide/resources/AP-performance-tasks.html?course=bjc4nyc_teacher.html&novideo&noassignment
-Unit 6 Teacher Guide: How Computers Work:https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/6-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
-Unit 7 Teacher Guide: Fractals and Recursion: https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/7-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
-Unit 8 Teacher Guide: Recursive Functions :https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/8-teaching-guide.topic
+* Beauty and Joy of Computing Teacher Guide  https://bjc.edc.org/bjc-r/course/bjc4nyc_teacher.html
+* Introduction to Teacher Guide:https://bjc.edc.org/bjc-r/cur/teaching-guide/U1/overview.html?course=bjc4nyc_teacher.html&novideo&noassignment
+* Unit 1 Teacher Guide: Introduction to Programming:https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/1-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
+* Unit 2 Teacher Guide: Abstraction:https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/2-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
+* Unit 3 Teacher Guide: Data Structures:https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/3-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
+> * Practice AP Create Task Teacher Guide:https://bjc.edc.org/bjc-r/cur/teaching-guide/resources/AP-performance-tasks.html?course=bjc4nyc_teacher.html&novideo&noassignment
+* Unit 4 Teacher Guide: How the Internet Works: https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/4-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
+* Unit 5 Teacher Guide: Algorithms and Simulations:https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/5-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
+> * AP Create Task Teacher Guide:https://bjc.edc.org/bjc-r/cur/teaching-guide/resources/AP-performance-tasks.html?course=bjc4nyc_teacher.html&novideo&noassignment
+* Unit 6 Teacher Guide: How Computers Work:https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/6-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
+* Unit 7 Teacher Guide: Fractals and Recursion: https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/7-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
+* Unit 8 Teacher Guide: Recursive Functions :https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/8-teaching-guide.topic
 
-## 孟老师SNAP！相关资料
-http://edu.snapontop.org/
-孟老师的SNAP平台   http://www.snapontop.org/
-注：孟老师花了三年时间做了这门课程，也与国际人士有广泛交流。
-具体内容请参考链接    https://mp.weixin.qq.com/s/-vW2UwmsyLVYlEFpCgaYRg
-【ACM-W公益编程活动】用计算机代码做刺绣和小游戏
 
 ## 信息安全课程
 https://teachingsecurity.org/
