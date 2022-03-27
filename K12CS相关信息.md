@@ -30,8 +30,23 @@ https://ny.pbslearningmedia.org/collection/crash-course-computer-science
 
 可参考做系列讲座，双语课，需要简化设计内容
 
-## BJC课程
-
+## BJC课程 Beauty and Joy of Computing 
+### 课程链接
+* 官网：https://bjc.edc.org
+* 在线课程: https://courses.edx.org/courses/course-v1:BerkeleyX+BJC.12x+3T2017/course/
+### 教师手册
+Beauty and Joy of Computing Teacher Guide  https://bjc.edc.org/bjc-r/course/bjc4nyc_teacher.html
+Introduction to Teacher Guide:https://bjc.edc.org/bjc-r/cur/teaching-guide/U1/overview.html?course=bjc4nyc_teacher.html&novideo&noassignment
+Unit 1 Teacher Guide: Introduction to Programming:https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/1-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
+Unit 2 Teacher Guide: Abstraction:https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/2-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
+Unit 3 Teacher Guide: Data Structures:https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/3-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
+Practice AP Create Task Teacher Guide:https://bjc.edc.org/bjc-r/cur/teaching-guide/resources/AP-performance-tasks.html?course=bjc4nyc_teacher.html&novideo&noassignment
+Unit 4 Teacher Guide: How the Internet Works: https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/4-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
+Unit 5 Teacher Guide: Algorithms and Simulations:https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/5-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
+AP Create Task Teacher Guide:https://bjc.edc.org/bjc-r/cur/teaching-guide/resources/AP-performance-tasks.html?course=bjc4nyc_teacher.html&novideo&noassignment
+Unit 6 Teacher Guide: How Computers Work:https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/6-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
+Unit 7 Teacher Guide: Fractals and Recursion: https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/7-teaching-guide.topic&course=bjc4nyc_teacher.html&novideo&noassignment
+Unit 8 Teacher Guide: Recursive Functions :https://bjc.edc.org/bjc-r/topic/topic.html?topic=nyc_bjc/8-teaching-guide.topic
 
 ## 孟老师SNAP！相关资料
 http://edu.snapontop.org/
@@ -42,8 +57,7 @@ http://edu.snapontop.org/
 
 ## 信息安全课程
 https://teachingsecurity.org/
-安全卡片
- http://securitycards.cs.washington.edu/    安全卡片鼓励您广泛而富有创意地思考计算机安全威胁。 根据4个维度探索42张牌。
+安全卡片 http://securitycards.cs.washington.edu/    安全卡片鼓励您广泛而富有创意地思考计算机安全威胁。 根据4个维度探索42张牌。
 
 # 参考书籍
 * 英文原版 DK帮你的孩子学计算机科学 STEM教育 Help Your Kids with Computer Science
