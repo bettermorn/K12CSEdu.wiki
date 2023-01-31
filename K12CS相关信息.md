@@ -25,7 +25,7 @@ https://makecode.com/online-learning?from=timeline
 
 ## 计算机历史和文化类故事
 美国公共广播电视公司PBS出品了系列短片，面向高中生介绍计算机历史和基本概念。相信能启发高中生，也能激发他们对计算机的兴趣。链接如下
-https://ny.pbslearningmedia.org/collection/crash-course-computer-science
+https://www.pbs.org/show/crash-course-computer-science/
 
 可参考做系列讲座，双语课，需要简化设计内容
 
