@@ -56,6 +56,13 @@ https://www.pbs.org/show/crash-course-computer-science/
 https://teachingsecurity.org/
 安全卡片 http://securitycards.cs.washington.edu/    安全卡片鼓励您广泛而富有创意地思考计算机安全威胁。 根据4个维度探索42张牌。
 
+## LeadCS.org from University of Chicago
+LeadCS.org https://leadcs.uchicago.edu/title/ is a resource for K-12 district and school leaders, teacher leaders, and their partners and advocates who wish to develop computer science education in their schools.
+The tools, information and recommendations you will find here were collected, cultivated and developed to help education leaders learn, plan, and take action to bring computer science learning opportunities to their students.
+
+## teachcomputing.org from UK
+https://teachcomputing.org/ for every child in every school in England to have a world-leading computing education.We aim to transform the way computing is taught in schools across the country – and enable more young people to benefit from studying this important subject. Through this, we believe that their skills and career opportunities will be enhanced.
+
 # 参考书籍
 * 英文原版 DK帮你的孩子学计算机科学 STEM教育 Help Your Kids with Computer Science
 http://product.dangdang.com/1142256217.html
