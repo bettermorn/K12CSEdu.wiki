@@ -12,6 +12,9 @@ https://www.K12cs.org
 
 
 # 课程信息
+## 语言比较
+[Which is better, Snap! or Scratch?](https://forum.snap.berkeley.edu/t/which-is-better-snap-or-scratch/5286)
+
 ## 艺术编程
 1.  https://www.turtlestitch.org/ 
 2.  https://p5js.org/
