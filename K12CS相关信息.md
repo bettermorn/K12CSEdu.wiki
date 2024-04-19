@@ -67,6 +67,18 @@ https://www.pbs.org/show/crash-course-computer-science/
 https://teachingsecurity.org/
 安全卡片 http://securitycards.cs.washington.edu/    安全卡片鼓励您广泛而富有创意地思考计算机安全威胁。 根据4个维度探索42张牌。
 
+## 探索太空数据科学和计算机课程
+Student Mission Control: Integrating Space Data Exploration into Data and Computer Science Education
+https://smc.berkeley.edu/
+非常好的一门课，融合了科学教育（国际空间站）、数据分析和程序设计内容，建议开给中小学生。伯克利Dan老师团队设计。
+
+## 量子计算
+A Quantum Abacus for Teaching Quantum Algorithms
+* https://legacy.cs.indiana.edu/~dgerman/2024/sigcse/rctmpx-01.pdf
+* Here's the pdf for the printed booklet:
+* https://legacy.cs.indiana.edu/~dgerman/2024/sigcse/the-little-qubitzer.pdf
+* Q is for Quantum: https://www.qisforquantum.org/
+
 ## LeadCS.org from University of Chicago
 LeadCS.org https://leadcs.uchicago.edu/title/ is a resource for K-12 district and school leaders, teacher leaders, and their partners and advocates who wish to develop computer science education in their schools.
 The tools, information and recommendations you will find here were collected, cultivated and developed to help education leaders learn, plan, and take action to bring computer science learning opportunities to their students.
