@@ -7,10 +7,11 @@ https://www.K12cs.org
 
 # 国际K12 AI相关信息
 * 网站 http://ai4k12.org/
+* 网站 https://www.teachai.org/
   
 * 文档 AI in K-12: What Students Should Know https://github.com/touretzkyds/ai4k12/raw/master/documents/ISTE_2019_Presentation_website_final.pdf
 
-# K2 AI其他参考资料
+# K12 AI其他参考资料
 * AI https://machinelearningforkids.co.uk/
 * Teachable Machine 。https://blog.google/technology/ai/teachable-machine/
 这里有个与硬件结合的AI项目实例。https://www.bilibili.com/video/BV1jT4y1W748/
