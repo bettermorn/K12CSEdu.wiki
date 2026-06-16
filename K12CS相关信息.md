@@ -1,3 +1,7 @@
+# SIGCSETS K12总结
+[SIGCSETS K12总结](https://github.com/bettermorn/K12CSEdu/wiki/SIGCSETS-K12%E6%80%BB%E7%BB%93)
+
+
 # 美国K12CS相关信息
 ## AP考试
 AP Computer Science Principles  https://apcentral.collegeboard.org/courses/ap-computer-science-principles
@@ -6,8 +10,9 @@ AP Computer Science Principles  https://apcentral.collegeboard.org/courses/ap-co
 https://www.K12cs.org
 
 # 国际K12 AI相关信息
-* 网站 http://ai4k12.org/
+* 网站 http://ai4k12.org/   包括很多资源 https://ai4k12.org/resources/list-of-resources/
 * 网站 https://www.teachai.org/
+* Consortium for Generative AI in CS Education Shaping the Future of Computer Science Education in the Age of AI. https://teachcswithai.org/ 计算机科学教育生成式人工智能联盟的使命是支持教育工作者战略性地调整教学方法与课程体系。联盟提供整合生成式人工智能所需的资源、培训及社群支持，确保学生在恪守学术诚信的前提下，掌握未来职业所需的高阶技能。获取开放教育资源 https://www.teachcswithai.org/courses
   
 * 文档 AI in K-12: What Students Should Know https://github.com/touretzkyds/ai4k12/raw/master/documents/ISTE_2019_Presentation_website_final.pdf
 
@@ -44,6 +49,7 @@ https://www.pbs.org/show/crash-course-computer-science/
 ## BJC课程 Beauty and Joy of Computing 
 ### 课程链接
 * 官网：https://bjc.edc.org
+* BJC Sparks Middle School / Early High School Curriculum  https://bjc.berkeley.edu/sparks/
 * 在线课程: https://courses.edx.org/courses/course-v1:BerkeleyX+BJC.12x+3T2017/course/
 ### 课程语言
 * 使用SNAP！可访问 https://snap.berkeley.edu/
@@ -85,7 +91,7 @@ LeadCS.org https://leadcs.uchicago.edu/title/ is a resource for K-12 district an
 The tools, information and recommendations you will find here were collected, cultivated and developed to help education leaders learn, plan, and take action to bring computer science learning opportunities to their students.
 
 ## teachcomputing.org from UK
-https://teachcomputing.org/ for every child in every school in England to have a world-leading computing education.We aim to transform the way computing is taught in schools across the country – and enable more young people to benefit from studying this important subject. Through this, we believe that their skills and career opportunities will be enhanced.
+https://teachcomputing.org/ for every child in every school in England to have a world-leading computing education. We aim to transform the way computing is taught in schools across the country – and enable more young people to benefit from studying this important subject. Through this, we believe that their skills and career opportunities will be enhanced.
 
 # 参考书籍
 * 英文原版 DK帮你的孩子学计算机科学 STEM教育 Help Your Kids with Computer Science
